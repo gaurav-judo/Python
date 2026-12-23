@@ -16,6 +16,9 @@
 #   code
 # functionname() -> calling the function 
 
+from ast import arg
+
+
 def Greet(): #defining a function
   return "Hello greetings from Sheriyans"
 print(Greet()) #this is calling the function
@@ -71,3 +74,11 @@ for i in range(2):
     for j in range(2):
         print(i, j)
 
+# -----------------------------------------------------------------------------------------------------------------------
+
+# *ARGS AND **KWARGS 
+
+# *args collect extra positional arguments as a tuple
+# **kwargs collect keywords arguments in a dictionary.
+# **kwargs stores keywords-value pairs in a dictionary 
+# These features make functions more dynamic by accepting a variable number of inputs

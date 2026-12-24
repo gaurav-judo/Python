@@ -134,6 +134,7 @@ for i in range(len(a) // 2):
   else:
     print("not a palindromic list")
     break
+  
 else:
   print("Palindromic list")
 
